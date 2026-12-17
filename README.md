@@ -270,6 +270,7 @@ Official integrations are maintained by companies building production ready MCP 
 - **[UnifAI](https://github.com/unifai-network/unifai-mcp-server)** - Dynamically search and call tools using [UnifAI Network](https://unifai.network)
 - **[Unstructured](https://github.com/Unstructured-IO/UNS-MCP)** - Set up and interact with your unstructured data processing workflows in [Unstructured Platform](https://unstructured.io)
 - **[urlDNA](https://github.com/urldna/mcp)** - Dynamically scan and analyze potentially malicious URLs using the [urlDNA](https://urlDNA.io)
+- **[US Pipeline.AI](https://github.com/joedouglas-lab/uspipeline-mcp-server)** - Official remote Streamable HTTP MCP server (`https://mcp.uspipeline.ai/mcp`) for deterministic U.S. contractor license verification (8.13M+ licensed professionals across 50 states + DC), property construction & permit summaries (20.25M+ parcels), and empirical municipal construction benchmarks.
 - **[Vectorize](https://github.com/vectorize-io/vectorize-mcp-server/)** - [Vectorize](https://vectorize.io) MCP server for advanced retrieval, Private Deep Research, Anything-to-Markdown file extraction and text chunking.
 - **[Verodat](https://github.com/Verodat/verodat-mcp-server)** - Interact with Verodat AI Ready Data platform
 - **[VeyraX](https://github.com/VeyraX/veyrax-mcp)** - Single tool to control all 100+ API integrations, and UI components
